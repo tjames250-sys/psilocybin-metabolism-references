@@ -273,6 +273,30 @@ U.S. Department of Justice, Drug Enforcement Administration, Diversion Control D
 "Controlled Substances - Alphabetical Order". Orange Book controlled substances list, revised 25-Jun-26. https://www.deadiversion.usdoj.gov/schedules/orangebook/c_cs_alpha.pdf
 
 ================================================================================
+BENEFIT DURATION AND ADVERSE EFFECTS: PSILOCYBIN AND EVIDENCE BOUNDARIES
+================================================================================
+
+Raison CL, Sanacora G, Woolley J, et al. (2023).
+"Single-Dose Psilocybin Treatment for Major Depressive Disorder: A Randomized Clinical Trial". JAMA. 330(9):843-853. doi:10.1001/jama.2023.14530. PMID: 37651119.
+Evidence: randomized psilocybin-versus-niacin trial with psychological support; six-week depression outcomes.
+
+Goodwin GM, Aaronson ST, Alvarez O, et al. (2022).
+"Single-Dose Psilocybin for a Treatment-Resistant Episode of Major Depression". New England Journal of Medicine. 387(18):1637-1648. doi:10.1056/NEJMoa2206443. PMID: 36322843.
+Evidence: randomized dose-comparison trial with psychological support; three-week primary outcome and inconclusive twelve-week sustained response.
+
+Gukasyan N, Davis AK, Barrett FS, Cosimano MP, Sepeda ND, Johnson MW, Griffiths RR (2022).
+"Efficacy and safety of psilocybin-assisted treatment for major depressive disorder: Prospective 12-month follow-up". Journal of Psychopharmacology. 36(2):151-158. doi:10.1177/02698811211073759.
+Evidence: 24-person follow-up after two supported psilocybin sessions; no continuing control group, and some participants began antidepressant medication.
+
+Yerubandi A, Thomas JE, Bhuiya NMMA, Harrington C, Villa Zapata L, Caballero J (2024).
+"Acute Adverse Effects of Therapeutic Doses of Psilocybin: A Systematic Review and Meta-Analysis". JAMA Network Open. 7(4):e245960. doi:10.1001/jamanetworkopen.2024.5960.
+Evidence: six randomized trials, 528 participants; common acute adverse effects typically resolved within 24-48 hours. Does not establish absence of rare or persistent harms.
+
+Evans J, Robinson OC, Argyri EK, Suseelan S, Murphy-Beiner A, McAlpine R, Luke D, Michelle K, Prideaux E (2023).
+"Extended difficulties following the use of psychedelic drugs: A mixed methods study". PLOS ONE. 18(10):e0293349. doi:10.1371/journal.pone.0293349.
+Evidence: self-selected reports of extended difficulties involving multiple substances and settings; not an incidence estimate for supervised psilocybin treatment or evidence for analogue efficacy.
+
+================================================================================
 CANCER SUPPORT AND PALLIATIVE CARE: HUMAN STUDIES
 ================================================================================
 
