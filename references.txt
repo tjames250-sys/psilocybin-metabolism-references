@@ -111,6 +111,9 @@ Agnorelli C, Spriggs M, Godfrey K, Sawicka G, Bohl B, Douglass H, Fagiolini A, P
 Johansen A, Plaven-Sigray P, Madsen MK, Sondergaard A, Messel C, Geisler M, Nasser A, McCulloch DEW, Beliveau V, Vassilieva A, Lund A, Lehel S, Ozenne B, Stenbaek DS, Fisher PM, Svarer C, Knudsen GM (2026).
 "Psilocybin's effect on human brain synaptic plasticity". Translational Psychiatry. Published online July 15, 2026. doi:10.1038/s41398-026-04285-y. PMID: 42457666.
 
+Baker JJ, Kogan E, Ma S, Lu J, Zuo Y (2026).
+"5-HT2A receptors in layer 5 pyramidal neurons mediate the neuroplastic but not the hallucinogenic effects of psilocybin". Nature Neuroscience. Published online October 15, 2026. doi:10.1038/s41593-026-02490-y. PMID: 42881224. PMCID: PMC13747297.
+
 Ardito F, Giuliani M, Perrone D, Troiano G, Lo Muzio L (2017).
 "The crucial role of protein phosphorylation in cell signaling and its use as targeted therapy (Review)". International Journal of Molecular Medicine. 40(2):271-280. doi:10.3892/ijmm.2017.3036. PMCID: PMC5500920. PMID: 28656226.
 
